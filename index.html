@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поддержать проект | Донаты</title>
+    <meta name="description" content="Реквизиты для поддержки проекта. Bitcoin, USDT, Ethereum.">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header class="profile">
+            <div class="avatar">
+                <img src="https://ui-avatars.com/api/?name=My+Project&background=random&size=128" alt="Logo">
+            </div>
+            <h1>Название Проекта</h1>
+            <p class="subtitle">Спасибо, что поддерживаете мое творчество!</p>
+        </header>
+
+        <main class="donation-list">
+            
+            <div class="card" onclick="copyText('usdt-address')">
+                <div class="card-icon usdt-color">
+                    <i class="fa-solid fa-t"></i>
+                </div>
+                <div class="card-info">
+                    <h3>USDT (TRC20)</h3>
+                    <p class="address" id="usdt-address">TX8...ваш_длинный_адрес_сюда...xyz</p>
+                    <span class="tap-hint">Нажмите, чтобы скопировать</span>
+                </div>
+                <div class="card-action">
+                    <i class="fa-regular fa-copy"></i>
+                </div>
+            </div>
+
+            <div class="card" onclick="copyText('btc-address')">
+                <div class="card-icon btc-color">
+                    <i class="fa-brands fa-bitcoin"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Bitcoin (BTC)</h3>
+                    <p class="address" id="btc-address">bc1q...ваш_btc_адрес...xyz</p>
+                    <span class="tap-hint">Нажмите, чтобы скопировать</span>
+                </div>
+                <div class="card-action">
+                    <i class="fa-regular fa-copy"></i>
+                </div>
+            </div>
+
+            <div class="card" onclick="copyText('eth-address')">
+                <div class="card-icon eth-color">
+                    <i class="fa-brands fa-ethereum"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Ethereum (ERC20)</h3>
+                    <p class="address" id="eth-address">0x...ваш_eth_адрес...xyz</p>
+                    <span class="tap-hint">Нажмите, чтобы скопировать</span>
+                </div>
+                <div class="card-action">
+                    <i class="fa-regular fa-copy"></i>
+                </div>
+            </div>
+            
+             <div class="card" onclick="copyText('card-number')">
+                <div class="card-icon card-color">
+                    <i class="fa-solid fa-credit-card"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Bank Card</h3>
+                    <p class="address" id="card-number">0000 0000 0000 0000</p>
+                    <span class="tap-hint">Нажмите, чтобы скопировать</span>
+                </div>
+                <div class="card-action">
+                    <i class="fa-regular fa-copy"></i>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <a href="https://t.me/ваш_юзернейм" target="_blank"><i class="fa-brands fa-telegram"></i> Telegram</a>
+            <a href="https://github.com/ваш_юзернейм" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </footer>
+    </div>
+
+    <div id="toast" class="toast">Адрес скопирован! ✅</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
